@@ -6,7 +6,8 @@
     "build": "rollup -c",
     "watch": "rollup -c -w",
     "example": "http-server",
-    "watch-local": "CUBEJS_API_URL=http://localhost:6020/cubejs-api/v1 rollup -c -w"
+    "watch-local": "CUBEJS_API_URL=http://localhost:6020/cubejs-api/v1 rollup -c -w",
+    "preinstall": "node preinstall.js"
   },
   "author": "Statsbot, Inc.",
   "dependencies": {
